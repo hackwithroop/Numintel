@@ -1,2 +1,2 @@
 # Numintel
-Enjoy the 🔥
+git clone https://github.com/hackwithroop/Numintel.git
