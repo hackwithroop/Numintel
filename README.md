@@ -1,4 +1,5 @@
-# NumIntel - Phone Number OSINT Tool
+pip install -r requirements.txt
+python numintel.py# NumIntel - Phone Number OSINT Tool
 
 NumIntel is a simple OSINT reconnaissance tool built in Python for Termux/Linux.
 
@@ -20,3 +21,7 @@ Enter number with country code:
 This tool uses public telecom metadata only.
 Do not use for harassment or illegal investigation.# Numintel
 git clone https://github.com/hackwithroop/Numintel.git
+git clone https://github.com/hackwithroop/numintel
+cd numintel
+pip install -r requirements.txt
+python numintel.py
